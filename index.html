@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NOIRVAULT STORE</title><meta name="description" content="متجر إلكتروني: الدفع عند الاستلام وتوصيل عبر HDH"><meta name="theme-color" content="#625bff">
+<style>
+:root{--bg:#f5f6f8;--ink:#171923;--muted:#707586;--line:#e7e9ef;--accent:#625bff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1100px;margin:auto;padding:0 16px}.top{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}.nav{height:66px;display:flex;justify-content:space-between;align-items:center}.brand{font-size:21px;font-weight:900}.brand span{color:var(--accent)}.btn{background:var(--accent);color:white;padding:11px 15px;border-radius:11px;font-weight:bold}.btn.alt{background:#efefff;color:var(--accent)}.btn:disabled{opacity:.45;cursor:not-allowed}.hero{margin:28px auto;background:linear-gradient(115deg,#171a2b,#414b80);color:white;border-radius:22px;padding:35px}.hero h1{font-size:clamp(27px,5vw,42px);margin:0 0 10px}.hero p{line-height:1.8;color:#e0e1ed}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:18px 0 50px}.card{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;display:flex;flex-direction:column}.card img{width:100%;height:190px;object-fit:cover;background:#eee}.info{padding:13px;display:flex;flex-direction:column;gap:9px;flex:1}.info h3{margin:0}.muted{color:var(--muted);font-size:13px;line-height:1.6}.price{font-size:18px;font-weight:900}.info button{margin-top:auto}.empty{grid-column:1/-1;text-align:center;padding:35px;background:white;border-radius:15px;color:var(--muted)}.card{position:relative}.off{position:absolute;top:10px;right:10px;background:#e53e3e;color:#fff;padding:3px 10px;border-radius:8px;font-weight:bold;font-size:13px;z-index:1}.price s{font-size:13px;font-weight:normal;color:var(--muted);margin-inline-start:6px}.promo{display:inline-block;background:#ffd84d;color:#3b2f00;padding:7px 15px;border-radius:999px;font-weight:bold;font-size:14px;margin-bottom:14px}.bar{margin:18px 0 6px;display:flex;flex-direction:column;gap:12px}.bar .promo{margin:0;display:block;text-align:center;border-radius:12px}.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.chips span{white-space:nowrap;background:white;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:bold}.tools{display:flex;gap:8px}.tools input{flex:1;min-width:0;border:1px solid var(--line);border-radius:11px;padding:11px;background:white}.btn.on{background:var(--accent);color:white}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#202333;color:white;padding:13px 19px;border-radius:12px;opacity:0;pointer-events:none;transition:.25s;z-index:20;box-shadow:0 8px 30px #0003}.toast.show{opacity:1;transform:translate(-50%,0)}.overlay{position:fixed;inset:0;background:#10132399;display:none;align-items:center;justify-content:center;padding:14px;z-index:10}.overlay.show{display:flex}.modal{background:white;border-radius:19px;width:min(560px,100%);max-height:90vh;overflow:auto;padding:20px}.modal h2{margin:0 0 15px}.close{float:left;background:#f0f1f5;border-radius:8px;padding:7px 10px}.line{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:11px 0}.line img{width:66px;height:66px;object-fit:cover;border-radius:10px}.grow{flex:1}.qty{display:flex;align-items:center;gap:7px}.qty button{background:#efefff;color:var(--accent);border-radius:7px;padding:5px 10px}.field{display:flex;flex-direction:column;gap:6px;margin:12px 0}.field label{font-weight:bold;font-size:13px}.field input,.field textarea,.field select{border:1px solid var(--line);border-radius:10px;padding:11px;width:100%;background:white}.delivery-box{display:grid;grid-template-columns:1fr 1fr;gap:10px}.delivery-option{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:11px;padding:11px;cursor:pointer;font-weight:bold;font-size:13px;background:#fafbfe}.delivery-option.active{border-color:var(--accent);background:#efefff;color:var(--accent)}.delivery-tip{background:#fff8e6;border:1px solid #f2dfa5;color:#6e5200;padding:10px 12px;border-radius:10px;font-size:12px;line-height:1.6;margin-top:4px}.desk-panel{background:#f7f8ff;border:1px solid #dce0ff;border-radius:12px;padding:12px;margin-top:8px}.summary-box{background:#f8f9fc;border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}.summary-row{display:flex;justify-content:space-between;margin:6px 0;font-size:14px}.hidden{display:none!important}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.actions .btn{flex:1}.confirm-product{display:flex;gap:12px;align-items:center;background:#f7f7fb;padding:12px;border-radius:13px;margin:8px 0}.confirm-product img{width:68px;height:68px;object-fit:cover;border-radius:10px}.total{display:flex;justify-content:space-between;font-weight:bold;padding:12px 0 4px;border-top:1px solid var(--line);font-size:17px}.success{text-align:center;padding:22px 8px}.success .tick{font-size:44px;color:#1b9b62}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.card img{height:160px}}@media(max-width:520px){.delivery-box{grid-template-columns:1fr}}@media(max-width:420px){.hero{padding:25px}.grid{gap:10px}.card img{height:135px}.brand{font-size:18px}}
+
+.discount-strip{margin:18px 0 22px;background:#171a2b;color:white;border-radius:16px;padding:14px 16px;overflow:hidden}
+.discount-strip h2{font-size:17px;margin:0 0 10px}.discount-track{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth}.deal{min-width:190px;max-width:210px;background:#ffffff16;border:1px solid #ffffff25;border-radius:12px;padding:10px;display:flex;gap:9px;align-items:center}.deal img{width:58px;height:58px;object-fit:cover;border-radius:9px}.deal b{display:block;font-size:13px}.deal small{color:#ffe36a}.floating-cart{position:fixed;bottom:22px;right:20px;z-index:8;width:62px;height:62px;border-radius:50%;background:var(--accent);color:#fff;box-shadow:0 8px 25px #0004;font-size:25px;display:flex;align-items:center;justify-content:center}.floating-cart em{position:absolute;top:-4px;left:-4px;background:#e53e3e;color:#fff;border-radius:20px;min-width:22px;height:22px;font-size:12px;font-style:normal;display:grid;place-items:center}.site-footer{margin-top:45px;padding:28px 16px;background:#171a2b;color:white;text-align:center;border-radius:20px 20px 0 0}.social-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px}.social-links a{color:white;text-decoration:none;background:#ffffff18;border:1px solid #ffffff30;padding:9px 14px;border-radius:10px;font-size:13px}
+</style></head><body>
+<header class="top"><div class="wrap nav"><div class="brand">NOIRVAULT<span>.</span>STORE</div><button class="btn alt" onclick="openCart()">السلة (<span id="count">0</span>)</button></div></header>
+<main class="wrap"><section class="bar"><div id="promo" class="promo hidden"></div><div class="chips"><span>💵 الدفع عند الاستلام</span><span>🚚 توصيل HDH لكل الولايات</span><span>💬 الطلب عبر WhatsApp</span></div><div class="tools"><input id="q" type="search" placeholder="ابحث عن منتج..." oninput="render()"><button class="btn alt hidden" id="offBtn" onclick="toggleOff()">🏷 العروض فقط</button></div></section>
+<section id="discountStrip" class="discount-strip hidden"><h2>🔥 أهم الخصومات</h2><div id="discountTrack" class="discount-track"></div></section><h2 id="products">المنتجات</h2><section class="grid" id="grid"></section></main><footer class="site-footer"><b>NOIRVAULT STORE</b><div class="muted" style="color:#c5c8d5">تابع صفحاتنا ليصلك كل جديد</div><div id="socialLinks" class="social-links"></div></footer><button class="floating-cart" onclick="openCart()" aria-label="فتح السلة">🛒<em id="floatCount">0</em></button><div class="toast" id="toast"></div>
+<div class="overlay" id="cartModal"><div class="modal"><button class="close" onclick="hide('cartModal')">✕</button><h2>سلة المشتريات</h2><div id="cartLines"></div><div class="total"><span>المجموع الفرعي</span><span id="cartTotal">0 دج</span></div><button class="btn" style="width:100%" onclick="goCheckout()">متابعة وإتمام الطلب</button></div></div>
+<div class="overlay" id="productModal"><div class="modal"><button class="close" onclick="hide('productModal')">✕</button><div id="productDetails"></div><div class="actions"><button class="btn" id="detailAddBtn">أضف إلى السلة</button><button class="btn alt" onclick="hide('productModal')">متابعة التسوق</button></div></div></div>
+<div class="overlay" id="checkoutModal"><div class="modal"><button class="close" onclick="hide('checkoutModal')">✕</button><h2>تأكيد تفاصيل الطلب</h2><div style="background:#f0fbf5;border:1px solid #ccebd9;color:#17643b;padding:11px;border-radius:11px;font-weight:bold;margin:10px 0 14px">طريقة الدفع: الدفع عند الاستلام • شركة التوصيل: HDH</div><div id="confirmProducts"></div><div class="field"><label>الاسم الكامل</label><input id="buyerName" placeholder="اسمك الكامل"></div><div class="field"><label>رقم الهاتف</label><input id="buyerPhone" placeholder="05XXXXXXXX أو 06XXXXXXXX أو 07XXXXXXXX"></div><div class="field"><label>الولاية</label><select id="buyerWilaya" onchange="syncFromMainWilaya()"><option value="">-- اختر الولاية --</option></select></div><div class="field"><label>نوع التوصيل (HDH)</label><div class="delivery-box"><label class="delivery-option active" id="optHome"><input type="radio" name="deliveryType" value="توصيل إلى المنزل" checked onchange="toggleDelivery()"> توصيل إلى المنزل</label><label class="delivery-option" id="optDesk"><input type="radio" name="deliveryType" value="توصيل إلى المكتب" onchange="toggleDelivery()"> توصيل إلى المكتب</label></div><div id="deskDetailsBox" class="desk-panel hidden"><div class="delivery-tip"><b>توصيل إلى مكتب HDH:</b> اختر ولاية مكتب الاستلام أولاً ثم حدّد الفرع أو اكتب عنوان المكتب بالتدقيق.</div><div class="field"><label>ولاية مكتب HDH</label><select id="deskWilaya" onchange="syncFromDeskWilaya()"><option value="">-- اختر ولاية المكتب --</option></select></div><div class="field"><label>اختر فرع / مكتب HDH (اختياري)</label><select id="deskBranch" onchange="applyBranchSelection()"><option value="">-- اختر فرعاً أو اكتب العنوان يدوياً أدناه --</option></select></div><div class="field" style="margin-bottom:0"><label>عنوان المكتب بالتدقيق (الوكالة / البلدية / نقطة الاستلام)</label><input id="buyerDesk" placeholder="مثال: وكالة HDH وسط المدينة - حي كيتاني - قرب ..."></div></div></div><div class="field"><label id="addressLabel">البلدية والعنوان التفصيلي</label><textarea id="buyerAddress" rows="2" placeholder="البلدية، الحي، الشارع، أو رقم المنزل"></textarea></div><div class="field"><label>ملاحظة (اختياري)</label><textarea id="buyerNote" rows="2"></textarea></div><div class="summary-box"><div class="summary-row"><span>سعر المنتجات:</span><span id="subtotalText">0 دج</span></div><div class="summary-row"><span>سعر توصيل HDH:</span><span id="shippingText">اختر الولاية</span></div><div class="total"><span>المجموع الكلي:</span><span id="confirmTotal">0 دج</span></div></div><div class="actions"><button class="btn" onclick="confirmOrder('site')">تأكيد الطلب عبر الموقع</button><button class="btn alt" onclick="confirmOrder('whatsapp')">تأكيد عبر WhatsApp</button></div><p class="muted">الدفع يكون نقداً عند استلام الطلب. راجع المنتجات والكمية وسعر توصيل HDH قبل التأكيد.</p></div></div>
+<div class="overlay" id="doneModal"><div class="modal"><div class="success"><div class="tick">✓</div><h2>تم تسجيل طلبك!</h2><p id="doneText" class="muted">شكراً لك. سنتواصل معك لتأكيد الطلب.</p><button class="btn" onclick="hide('doneModal')">متابعة التسوق</button></div></div></div>
+<script>
+const PKEY='modern_store_products_v1', SKEY='modern_store_settings_v1', OKEY='modern_store_orders_v1', CKEY='modern_store_cart_v1';
+const CLOUD_ORDERS_URL='/api/orders';
+const CARRIER_NAME='HDH';
+const WILAYAS=['01 - أدرار','02 - الشلف','03 - الأغواط','04 - أم البواقي','05 - باتنة','06 - بجاية','07 - بسكرة','08 - بشار','09 - البليدة','10 - البويرة','11 - تمنراست','12 - تبسة','13 - تلمسان','14 - تيارت','15 - تيزي وزو','16 - الجزائر','17 - الجلفة','18 - جيجل','19 - سطيف','20 - سعيدة','21 - سكيكدة','22 - سيدي بلعباس','23 - عنابة','24 - قالمة','25 - قسنطينة','26 - المدية','27 - مستغانم','28 - المسيلة','29 - معسكر','30 - ورقلة','31 - وهران','32 - البيض','33 - إليزي','34 - برج بوعريريج','35 - بومرداس','36 - الطارف','37 - تندوف','38 - تيسمسيلت','39 - الوادي','40 - خنشلة','41 - سوق أهراس','42 - تيبازة','43 - ميلة','44 - عين الدفلى','45 - النعامة','46 - عين تموشنت','47 - غرداية','48 - غليزان','49 - تيميمون','50 - برج باجي مختار','51 - أولاد جلال','52 - بني عباس','53 - إن صالح','54 - إن قزام','55 - تقرت','56 - جانت','57 - المغير','58 - المنيعة'];
+
+// أسعار التوصيل عبر HDH: [سعر_المنزل, سعر_المكتب]
+const DEFAULT_RATE={home:800,desk:500};
+const HDH_RATES={
+  '16 - الجزائر':{home:500,desk:300},
+  '09 - البليدة':{home:600,desk:350},
+  '42 - تيبازة':{home:650,desk:400},
+  '35 - بومرداس':{home:650,desk:400},
+  '13 - تلمسان':{home:800,desk:450},
+  '31 - وهران':{home:750,desk:450},
+  '25 - قسنطينة':{home:750,desk:450},
+  '19 - سطيف':{home:750,desk:450},
+  '23 - عنابة':{home:800,desk:500},
+  '06 - بجاية':{home:750,desk:450},
+  '15 - تيزي وزو':{home:700,desk:400},
+  '01 - أدرار':{home:1300,desk:850},
+  '11 - تمنراست':{home:1500,desk:950},
+  '33 - إليزي':{home:1500,desk:950},
+  '37 - تندوف':{home:1400,desk:900}
+};
+
+// فروع مقترحة حسب الولاية (يمكنك إضافة أو تعديل الفروع بسهولة)
+const HDH_BRANCHES={
+  '13 - تلمسان':['مكتب HDH تلمسان الوسط (شارع 1 نوفمبر)','مكتب HDH مغنية','مكتب HDH المنصورة'],
+  '16 - الجزائر':['مكتب HDH باب الزوار','مكتب HDH حسين داي','مكتب HDH الشراقة'],
+  '31 - وهران':['مكتب HDH بئر الجير','مكتب HDH السانيا','مكتب HDH وسط المدينة'],
+  '25 - قسنطينة':['مكتب HDH الخروب','مكتب HDH علي منجلي','مكتب HDH سيدي مبروك'],
+  '19 - سطيف':['مكتب HDH وسط سطيف','مكتب HDH العلمة']
+};
+
+const wilayaOptions='<option value="">-- اختر الولاية --</option>'+WILAYAS.map(w=>`<option value="${w}">${w}</option>`).join('');
+buyerWilaya.innerHTML=wilayaOptions;
+deskWilaya.innerHTML='<option value="">-- اختر ولاية المكتب --</option>'+WILAYAS.map(w=>`<option value="${w}">${w}</option>`).join('');
+
+const defaults=[{id:1,name:'خاتم أنيق',price:1800,stock:8,image:'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=700',desc:'تصميم عصري يضيف لمسة مميزة لإطلالتك.'},{id:2,name:'سلسلة فضية',price:3200,stock:5,image:'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=700',desc:'إكسسوار بسيط وأنيق للاستعمال اليومي.'},{id:3,name:'سوار عصري',price:2200,stock:12,image:'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=700',desc:'تفاصيل جميلة تناسب مختلف الإطلالات.'}];
+const load=(k,f)=>{try{let v=JSON.parse(localStorage.getItem(k));return v??f}catch(e){return f}};
+let hasLocal=Array.isArray(load(PKEY,null)), products=hasLocal?load(PKEY,[]):defaults, settings=load(SKEY,{whatsapp:''}), cart=load(CKEY,{}), sending=false;
+const cleanCart=()=>{cart=Object.fromEntries(Object.entries(cart).filter(([id,q])=>q>0&&products.some(p=>p.id==id)))};
+const saveCart=()=>{try{localStorage.setItem(CKEY,JSON.stringify(cart))}catch(e){}};
+cleanCart();
+// بيانات المتجر الحقيقية (المنتجات + رقم WhatsApp) تأتي من الملف الذي تصدّره لوحة الإدارة
+fetch('store-data.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;if(d.whatsapp)settings.whatsapp=String(d.whatsapp);if(d.promo!==undefined)settings.promo=String(d.promo);if(Array.isArray(d.socials))settings.socials=d.socials;if(!hasLocal&&Array.isArray(d.products)){products=d.products;cleanCart()}render()}).catch(()=>{});
+const activeDiscount=p=>{let d=Number(p.discount)||0;if(p.discountStart&&p.discountEnd){let n=Date.now();return n>=new Date(p.discountStart).getTime()&&n<=new Date(p.discountEnd).getTime()?d:0}return d};
+const unit=p=>Math.round(Number(p.price||0)*(1-activeDiscount(p)/100));
+const priceHtml=p=>activeDiscount(p)>0?`<div class="price">${money(unit(p))}<s>${money(p.price)}</s></div>`:`<div class="price">${money(p.price)}</div>`;
+let offOnly=false;
+const shown=()=>{let t=(document.getElementById('q')?.value||'').trim().toLowerCase();return products.filter(p=>(!offOnly||Number(p.discount)>0)&&(!t||(p.name+' '+(p.desc||'')).toLowerCase().includes(t)))};
+function toggleOff(){offOnly=!offOnly;document.getElementById('offBtn').classList.toggle('on',offOnly);render()}
+function renderPromo(){let mx=Math.max(0,...products.map(p=>activeDiscount(p))),el=document.getElementById('promo'),b=document.getElementById('offBtn');if(settings.promo)el.textContent=settings.promo;else if(mx>0)el.innerHTML='🔥 خصومات تصل إلى <bdi>'+mx+'%</bdi>';else el.textContent='';el.classList.toggle('hidden',!settings.promo&&mx<=0);if(mx<=0&&offOnly){offOnly=false;b.classList.remove('on')}b.classList.toggle('hidden',mx<=0)}
+const money=n=>Number(n||0).toLocaleString('fr-FR')+' دج';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function getDeliveryType(){return document.querySelector('input[name="deliveryType"]:checked')?.value||'توصيل إلى المنزل'}
+function getEffectiveWilaya(){
+  let isDesk=getDeliveryType()==='توصيل إلى المكتب';
+  return (isDesk&&deskWilaya.value)?deskWilaya.value:buyerWilaya.value;
+}
+function populateBranches(w){
+  let list=HDH_BRANCHES[w]||[];
+  deskBranch.innerHTML='<option value="">-- اختر فرعاً أو اكتب العنوان يدوياً أدناه --</option>'+list.map(b=>`<option value="${esc(b)}">${esc(b)}</option>`).join('');
+}
+function applyBranchSelection(){
+  if(deskBranch.value) buyerDesk.value=deskBranch.value;
+}
+function syncFromMainWilaya(){
+  if(buyerWilaya.value&&!deskWilaya.value) deskWilaya.value=buyerWilaya.value;
+  populateBranches(deskWilaya.value||buyerWilaya.value);
+  updateShippingUI();
+}
+function syncFromDeskWilaya(){
+  if(deskWilaya.value) buyerWilaya.value=deskWilaya.value;
+  buyerDesk.value='';
+  populateBranches(deskWilaya.value);
+  updateShippingUI();
+}
+function getShippingPrice(wilaya,deliveryType){
+  if(!wilaya)return 0;
+  let r=HDH_RATES[wilaya]||DEFAULT_RATE;
+  return deliveryType==='توصيل إلى المكتب'?Number(r.desk||0):Number(r.home||0);
+}
+function toggleDelivery(){
+  let isDesk=getDeliveryType()==='توصيل إلى المكتب';
+  optHome.classList.toggle('active',!isDesk);
+  optDesk.classList.toggle('active',isDesk);
+  deskDetailsBox.classList.toggle('hidden',!isDesk);
+  if(isDesk){
+    if(!deskWilaya.value&&buyerWilaya.value) deskWilaya.value=buyerWilaya.value;
+    populateBranches(deskWilaya.value);
+  }
+  addressLabel.textContent=isDesk?'البلدية أو توضيح إضافي (اختياري)':'البلدية والعنوان التفصيلي';
+  buyerAddress.placeholder=isDesk?'البلدية أو أي توضيح إضافي':'البلدية، الحي، الشارع، أو رقم المنزل';
+  updateShippingUI();
+}
+function updateShippingUI(){
+  let sub=total(), dType=getDeliveryType(), wilaya=getEffectiveWilaya();
+  subtotalText.textContent=money(sub);
+  if(!wilaya){shippingText.textContent='اختر الولاية';confirmTotal.textContent=money(sub);return}
+  let ship=getShippingPrice(wilaya,dType);
+  shippingText.textContent=money(ship);
+  confirmTotal.textContent=money(sub+ship);
+}
+function render(){let list;grid.innerHTML=(list=shown()).length?list.map(p=>`<article class="card">${activeDiscount(p)>0?`<span class="off" dir="ltr">-${activeDiscount(p)}%</span>`:''}<img src="${esc(p.image)}" alt="${esc(p.name)}" onclick="openProduct(${p.id})" style="cursor:pointer" onerror="this.onerror=null;this.src='https://placehold.co/600x400?text=Product'"><div class="info"><h3 onclick="openProduct(${p.id})" style="cursor:pointer">${esc(p.name)}</h3><div class="muted">${esc(p.desc)}</div>${priceHtml(p)}<div class="muted">${p.stock>0?'متوفر: '+p.stock:'نفد المخزون'}</div><button class="btn" ${p.stock<=0?'disabled':''} onclick="add(${p.id})">أضف إلى السلة</button></div></article>`).join(''):'<div class="empty">لا توجد منتجات مطابقة.</div>';renderPromo();renderDiscounts();renderSocials();updateCount()}
+function renderDiscounts(){let deals=products.filter(p=>activeDiscount(p)>0).sort((a,b)=>activeDiscount(b)-activeDiscount(a));let box=document.getElementById('discountStrip'),track=document.getElementById('discountTrack');box.classList.toggle('hidden',!deals.length);track.innerHTML=deals.map(p=>`<div class="deal" onclick="openProduct(${p.id})" style="cursor:pointer"><img src="${esc(p.image)}" alt=""><div><b>${esc(p.name)}</b><small>خصم ${activeDiscount(p)}% · ${money(unit(p))}</small></div></div>`).join('');}
+function renderSocials(){let links=Array.isArray(settings.socials)?settings.socials:[];socialLinks.innerHTML=links.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.name)}</a>`).join('');}
+function openProduct(id){let p=products.find(x=>x.id===id);if(!p)return;productDetails.innerHTML=`<img src="${esc(p.image)}" alt="${esc(p.name)}" style="width:100%;max-height:260px;object-fit:contain;background:#f3f4f7;border-radius:13px" onerror="this.onerror=null;this.src='https://placehold.co/600x400?text=Product'"><h2 style="margin:14px 0 8px">${esc(p.name)}</h2>${activeDiscount(p)>0?`<span class="off" dir="ltr" style="position:static;display:inline-block;margin-bottom:8px">-${activeDiscount(p)}%</span>`:''}${priceHtml(p)}<p class="muted" style="font-size:14px">${esc(p.desc||'لا توجد تفاصيل إضافية لهذا المنتج.')}</p><p class="muted">${p.stock>0?'متوفر في المخزون: '+p.stock:'غير متوفر حالياً'}</p><div style="background:#f0fbf5;border:1px solid #ccebd9;color:#17643b;padding:12px;border-radius:11px;font-weight:bold;margin-top:12px">الدفع عند الاستلام متاح</div>`;detailAddBtn.disabled=p.stock<=0;detailAddBtn.textContent=p.stock>0?'أضف إلى السلة':'غير متوفر';detailAddBtn.onclick=()=>{add(id);hide('productModal')};show('productModal')}
+function add(id){let p=products.find(x=>x.id===id);if(!p||p.stock<=0)return;cart[id]=Math.min((cart[id]||0)+1,p.stock);updateCount();saveCart();toast('✓ تمت إضافة '+p.name+' إلى السلة')}
+let toastT;function toast(t){let el=document.getElementById('toast');el.textContent=t;el.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('show'),2800)}
+function updateCount(){let n=Object.values(cart).reduce((a,b)=>a+b,0);count.textContent=n;floatCount.textContent=n}
+function hide(id){document.getElementById(id).classList.remove('show')}function show(id){document.getElementById(id).classList.add('show')}
+function total(){return Object.entries(cart).reduce((s,[id,q])=>s+unit(products.find(p=>p.id==id)||{})*q,0)}
+function openCart(){renderCart();show('cartModal')}
+function renderCart(){let entries=Object.entries(cart).filter(([id,q])=>q>0);cartLines.innerHTML=entries.length?entries.map(([id,q])=>{let p=products.find(x=>x.id==id);return `<div class="line"><img src="${esc(p.image)}"><div class="grow"><b>${esc(p.name)}</b><div class="muted">${money(unit(p))} × ${q}</div></div><div class="qty"><button onclick="change(${id},-1)">−</button>${q}<button onclick="change(${id},1)">+</button></div></div>`}).join(''):'<p class="muted">السلة فارغة.</p>';cartTotal.textContent=money(total())}
+function change(id,d){let p=products.find(x=>x.id===id);cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];else cart[id]=Math.min(cart[id],p.stock);renderCart();updateCount();saveCart()}
+function goCheckout(){if(!Object.keys(cart).length){toast('السلة فارغة');return}hide('cartModal');toggleDelivery();confirmProducts.innerHTML=Object.entries(cart).map(([id,q])=>{let p=products.find(x=>x.id==id);return `<div class="confirm-product"><img src="${esc(p.image)}"><div class="grow"><b>${esc(p.name)}</b><div class="muted">الكمية: ${q} × ${money(unit(p))}</div></div><b>${money(q*unit(p))}</b></div>`}).join('');updateShippingUI();show('checkoutModal')}
+async function confirmOrder(method){
+  let name=buyerName.value.trim(), phone=buyerPhone.value.trim(), deliveryType=getDeliveryType();
+  let wilaya=deliveryType==='توصيل إلى المكتب'?(deskWilaya.value.trim()||buyerWilaya.value.trim()):buyerWilaya.value.trim();
+  let deskAddress=deliveryType==='توصيل إلى المكتب'?buyerDesk.value.trim():'', details=buyerAddress.value.trim();
+  if(sending)return;
+  if(!name||!phone||!wilaya){toast('يرجى إدخال الاسم والهاتف واختيار الولاية');return}
+  phone=phone.replace(/[\s.\-]/g,'').replace(/^(\+213|00213)/,'0');
+  if(!/^0[567]\d{8}$/.test(phone)){toast('رقم الهاتف غير صحيح، مثال: 0555123456');return}
+  if(method==='whatsapp'&&!settings.whatsapp){toast('رقم WhatsApp غير مُعدّ بعد في المتجر');return}
+  let bad=Object.entries(cart).find(([id,q])=>{let p=products.find(x=>x.id==id);return !p||p.stock<q});
+  if(bad){toast('بعض الكميات لم تعد متوفرة، راجع السلة');hide('checkoutModal');renderCart();show('cartModal');return}
+  if(deliveryType==='توصيل إلى المكتب'&&!deskAddress){toast('يرجى اختيار أو كتابة عنوان مكتب HDH بالتدقيق');return}
+  if(deliveryType==='توصيل إلى المنزل'&&!details){toast('يرجى إدخال البلدية والعنوان التفصيلي');return}
+  let subtotal=total(), shipping=getShippingPrice(wilaya,deliveryType), grandTotal=subtotal+shipping;
+  let fullAddress=deliveryType==='توصيل إلى المكتب'
+    ? `${wilaya} — مكتب HDH: ${deskAddress}${details?' ('+details+')':''}`
+    : `${wilaya} — منزل: ${details}`;
+  let items=Object.entries(cart).map(([id,q])=>{let p=products.find(x=>x.id==id);return {name:p.name,price:unit(p),quantity:q}});
+  let order={id:'ORD-'+Date.now(),date:new Date().toISOString(),name,phone,wilaya,carrier:CARRIER_NAME,deliveryType,deskAddress,address:fullAddress,note:buyerNote.value.trim(),items,subtotal,shipping,total:grandTotal,paymentMethod:'الدفع عند الاستلام',status:'جديد'};
+  const post=()=>fetch(CLOUD_ORDERS_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(order)}).then(r=>{if(!r.ok)throw 0});
+  if(CLOUD_ORDERS_URL&&method==='site'){
+    sending=true;toast('جارٍ إرسال الطلب...');
+    try{await post()}catch(e){sending=false;toast('تعذّر إرسال الطلب، أعد المحاولة أو استخدم WhatsApp');return}
+    sending=false;
+  }else if(CLOUD_ORDERS_URL){post().catch(()=>{})}
+  try{let orders=load(OKEY,[]);orders.unshift(order);localStorage.setItem(OKEY,JSON.stringify(orders))}catch(e){}
+  let message=`طلب جديد ${order.id}\nشركة التوصيل: ${CARRIER_NAME}\n${items.map(x=>`• ${x.name} × ${x.quantity} = ${money(x.price*x.quantity)}`).join('\n')}\nالمنتجات: ${money(subtotal)}\nتوصيل HDH: ${money(shipping)}\nالمجموع الكلي: ${money(grandTotal)}\nالاسم: ${name}\nالهاتف: ${phone}\nالولاية: ${wilaya}\nنوع التوصيل: ${deliveryType}\nالعنوان بالتدقيق: ${fullAddress}\nملاحظة: ${order.note||'لا توجد'}`;
+  hide('checkoutModal');
+  if(method==='whatsapp'){window.open('https://wa.me/'+settings.whatsapp+'?text='+encodeURIComponent(message),'_blank')}
+  
+  doneText.textContent='رقم طلبك: '+order.id+' — '+CARRIER_NAME+' ('+deliveryType+') • المجموع: '+money(grandTotal);
+  cart={};saveCart();updateCount();show('doneModal');
+}
+document.querySelectorAll('.overlay').forEach(o=>o.addEventListener('mousedown',e=>{if(e.target===o)o.classList.remove('show')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.overlay.show').forEach(o=>o.classList.remove('show'))});
+if(!CLOUD_ORDERS_URL)document.querySelector('[onclick*="\'site\'"]').classList.add('hidden');
+render();
+</script></body></html>
